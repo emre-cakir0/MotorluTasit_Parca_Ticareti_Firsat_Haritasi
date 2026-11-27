@@ -1,0 +1,17 @@
+table W_Buyume
+	lineageTag: 87371b40-2e54-5739-984f-4babc6d94069
+
+	column deger
+		dataType: int64
+		lineageTag: a936f3d6-9e38-5615-a5a6-4e1c174e594e
+		summarizeBy: none
+		sourceColumn: deger
+
+	partition W_Buyume = m
+		mode: import
+		source =
+				let
+				    Kaynak = #table(type table [deger=Int64.Type], List.Transform({0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100}, each {_}))
+				in
+				    Kaynak
+

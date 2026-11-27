@@ -1,0 +1,217 @@
+table avrupa
+	lineageTag: e45b6cdf-6ceb-525a-a59a-21f051c35b2a
+
+	column iso3
+		dataType: string
+		lineageTag: 887c7aa4-d5b2-525e-80dd-e76d7fcb3164
+		summarizeBy: none
+		sourceColumn: iso3
+
+	column bolge
+		dataType: string
+		lineageTag: 9a88638c-4fe8-5498-8393-55ec8889b5ac
+		summarizeBy: none
+		sourceColumn: bolge
+
+	column yas_kaynagi
+		dataType: string
+		lineageTag: 05db49d3-3cf7-56b3-90b5-6b9ff3857a12
+		summarizeBy: none
+		sourceColumn: yas_kaynagi
+
+	column filo_skor
+		dataType: double
+		lineageTag: 85016fa2-6cb9-5b67-bea2-470c47ecb4c2
+		summarizeBy: none
+		sourceColumn: filo_skor
+
+	column y10_ustu_pay
+		dataType: double
+		lineageTag: 48c3ccfa-b9e1-53d7-b579-1b8c33652787
+		summarizeBy: none
+		sourceColumn: y10_ustu_pay
+
+	column y20_ustu_pay
+		dataType: double
+		lineageTag: d0f8e0fc-c594-5cda-92da-3037b9770fe5
+		summarizeBy: none
+		sourceColumn: y20_ustu_pay
+
+	column filo_cagr
+		dataType: double
+		lineageTag: b1c26013-66c9-567c-9ca1-583c629aaf0e
+		summarizeBy: none
+		sourceColumn: filo_cagr
+
+	column filo_cagr_donem
+		dataType: string
+		lineageTag: 20d258dd-8c34-51a2-bea2-6cbf85baac57
+		summarizeBy: none
+		sourceColumn: filo_cagr_donem
+
+	column kamyon_1000kisi
+		dataType: double
+		lineageTag: d67629f9-e456-57cc-b230-3d63aa0dffc6
+		summarizeBy: none
+		sourceColumn: kamyon_1000kisi
+
+	column tr_ihr_8708_2022
+		dataType: int64
+		lineageTag: 6bd219f6-001f-5fb8-8eac-76e1a9bd431e
+		summarizeBy: none
+		sourceColumn: tr_ihr_8708_2022
+
+	column tr_ihr_8708_2024
+		dataType: int64
+		lineageTag: 18bf447b-aac4-5aec-b797-587764a94e90
+		summarizeBy: none
+		sourceColumn: tr_ihr_8708_2024
+
+	column tr_ihr_8708_2025
+		dataType: int64
+		lineageTag: 2b38c5ca-2f7c-5a2a-9bfa-510e5e18a50e
+		summarizeBy: none
+		sourceColumn: tr_ihr_8708_2025
+
+	column tr_ihr_cagr_22_25
+		dataType: double
+		lineageTag: 2f373890-ce1a-509e-b4fc-82e7b3769ccc
+		summarizeBy: none
+		sourceColumn: tr_ihr_cagr_22_25
+
+	column binek_uretim_2024
+		dataType: int64
+		lineageTag: 5486eda9-0709-551f-955d-8e9235b6eb11
+		summarizeBy: none
+		sourceColumn: binek_uretim_2024
+
+	column oem_uretim_ulkesi
+		dataType: boolean
+		lineageTag: 9d44c5be-3941-589c-923c-1b9ffa5c0ed1
+		summarizeBy: none
+		sourceColumn: oem_uretim_ulkesi
+
+	column beklenen_ihracat_usd
+		dataType: double
+		lineageTag: 69475134-378a-5231-8e62-8d2afe7dbd03
+		summarizeBy: none
+		sourceColumn: beklenen_ihracat_usd
+
+	column ihracat_orani
+		dataType: double
+		lineageTag: 1a580486-403e-54f9-b668-41812ab46f9c
+		summarizeBy: none
+		sourceColumn: ihracat_orani
+
+	column ihracat_boslugu_usd
+		dataType: double
+		lineageTag: 1297489b-1337-5f4f-b093-fce71e5ebe31
+		summarizeBy: none
+		sourceColumn: ihracat_boslugu_usd
+
+	column ihracat_yogunlugu_usd_filo
+		dataType: double
+		lineageTag: 3f6525c7-2631-5c60-b94c-cb990a3639e9
+		summarizeBy: none
+		sourceColumn: ihracat_yogunlugu_usd_filo
+
+	column firsat_skoru_varsayilan
+		dataType: double
+		lineageTag: a05af2d0-38bd-5bc9-bdc3-9b51fb1a7e41
+		summarizeBy: none
+		sourceColumn: firsat_skoru_varsayilan
+
+	column yuksek_artik_uyari
+		dataType: boolean
+		lineageTag: 86a1cb49-4a9d-5ae4-99e1-3c22ff5551a4
+		summarizeBy: none
+		sourceColumn: yuksek_artik_uyari
+
+	column dusuk_artik_uyari
+		dataType: boolean
+		lineageTag: e0cf08d5-7f1f-5b38-b75a-251ee59df17f
+		summarizeBy: none
+		sourceColumn: dusuk_artik_uyari
+
+	column kucuk_pazar
+		dataType: boolean
+		lineageTag: 6ba83b9d-af2f-5163-a3c3-5416d2cb1610
+		summarizeBy: none
+		sourceColumn: kucuk_pazar
+
+	column kisi_basi_uyari
+		dataType: boolean
+		lineageTag: 1a83230e-ae29-5be6-bf68-826af2cfe1e8
+		summarizeBy: none
+		sourceColumn: kisi_basi_uyari
+
+	column kalite_notu
+		dataType: string
+		lineageTag: ba755da8-1499-5303-ac1b-dc01c0a17c84
+		summarizeBy: none
+		sourceColumn: kalite_notu
+
+	column pct_hacim
+		dataType: double
+		lineageTag: b01ce2cd-1d24-5766-b129-fe8b570a274e
+		summarizeBy: none
+		sourceColumn: pct_hacim
+
+	column pct_yas
+		dataType: double
+		lineageTag: 2e50f02e-0f58-538b-9734-5334ac06c6ab
+		summarizeBy: none
+		sourceColumn: pct_yas
+
+	column pct_buyume
+		dataType: double
+		lineageTag: 260bda06-1721-5057-adce-e99f9b5fea19
+		summarizeBy: none
+		sourceColumn: pct_buyume
+
+	column yas_yili
+		dataType: double
+		lineageTag: 7e2b88be-00fa-5c97-9966-8774686d0176
+		summarizeBy: none
+		sourceColumn: yas_yili
+
+	column sh_y0_2
+		dataType: double
+		lineageTag: 621c0acd-8f78-569a-a753-b97d1fe54061
+		summarizeBy: none
+		sourceColumn: sh_y0_2
+
+	column sh_y2_5
+		dataType: double
+		lineageTag: 8595b548-c189-53a6-8750-1ffef737b6c2
+		summarizeBy: none
+		sourceColumn: sh_y2_5
+
+	column sh_y5_10
+		dataType: double
+		lineageTag: d44002ea-8e6f-5def-9b15-88a9207179f2
+		summarizeBy: none
+		sourceColumn: sh_y5_10
+
+	column sh_y10_20
+		dataType: double
+		lineageTag: 21c5e40f-f136-532d-806d-8ff81754febc
+		summarizeBy: none
+		sourceColumn: sh_y10_20
+
+	column sh_y20_ustu
+		dataType: double
+		lineageTag: 4a84d19c-5601-5df6-93e5-7bfd97c20151
+		summarizeBy: none
+		sourceColumn: sh_y20_ustu
+
+	partition avrupa = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Columns=34, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Basliklar = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Tipli = Table.TransformColumnTypes(Basliklar, {{"iso3", type text}, {"bolge", type text}, {"yas_kaynagi", type text}, {"filo_skor", type number}, {"y10_ustu_pay", type number}, {"y20_ustu_pay", type number}, {"filo_cagr", type number}, {"filo_cagr_donem", type text}, {"kamyon_1000kisi", type number}, {"tr_ihr_8708_2022", Int64.Type}, {"tr_ihr_8708_2024", Int64.Type}, {"tr_ihr_8708_2025", Int64.Type}, {"tr_ihr_cagr_22_25", type number}, {"binek_uretim_2024", Int64.Type}, {"oem_uretim_ulkesi", type logical}, {"beklenen_ihracat_usd", type number}, {"ihracat_orani", type number}, {"ihracat_boslugu_usd", type number}, {"ihracat_yogunlugu_usd_filo", type number}, {"firsat_skoru_varsayilan", type number}, {"yuksek_artik_uyari", type logical}, {"dusuk_artik_uyari", type logical}, {"kucuk_pazar", type logical}, {"kisi_basi_uyari", type logical}, {"kalite_notu", type text}, {"pct_hacim", type number}, {"pct_yas", type number}, {"pct_buyume", type number}, {"yas_yili", type number}, {"sh_y0_2", type number}, {"sh_y2_5", type number}, {"sh_y5_10", type number}, {"sh_y10_20", type number}, {"sh_y20_ustu", type number}}, "en-US")
+				in
+				    Tipli
+

@@ -1,0 +1,17 @@
+table W_Ivme
+	lineageTag: 89629c52-b7b1-5ddb-872c-bed5aa72e339
+
+	column deger
+		dataType: int64
+		lineageTag: 82ed4395-bbb4-54ac-b5e6-38e448caea22
+		summarizeBy: none
+		sourceColumn: deger
+
+	partition W_Ivme = m
+		mode: import
+		source =
+				let
+				    Kaynak = #table(type table [deger=Int64.Type], List.Transform({0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100}, each {_}))
+				in
+				    Kaynak
+

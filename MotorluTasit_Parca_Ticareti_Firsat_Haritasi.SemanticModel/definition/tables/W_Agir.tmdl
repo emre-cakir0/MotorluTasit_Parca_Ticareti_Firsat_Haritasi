@@ -1,0 +1,17 @@
+table W_Agir
+	lineageTag: f656b37b-feed-5956-94c9-e653d4e14c75
+
+	column deger
+		dataType: int64
+		lineageTag: 8448b3c6-d10b-57ab-be57-aa926dda8ba8
+		summarizeBy: none
+		sourceColumn: deger
+
+	partition W_Agir = m
+		mode: import
+		source =
+				let
+				    Kaynak = #table(type table [deger=Int64.Type], List.Transform({0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100}, each {_}))
+				in
+				    Kaynak
+

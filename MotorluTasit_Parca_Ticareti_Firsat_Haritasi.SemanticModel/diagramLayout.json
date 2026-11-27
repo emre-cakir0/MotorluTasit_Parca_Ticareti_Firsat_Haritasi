@@ -1,0 +1,191 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1250,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1177.6781390948806,
+            "y": 316.70327182750066
+          },
+          "nodeIndex": "_Olcu",
+          "nodeLineageTag": "64842c22-dd17-5d0b-8daa-4dfdae629280",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 659.46263025395717,
+            "y": 226.05640073010022
+          },
+          "nodeIndex": "avrupa",
+          "nodeLineageTag": "e45b6cdf-6ceb-525a-a59a-21f051c35b2a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 412.931347108603,
+            "y": 583.40654365500154
+          },
+          "nodeIndex": "dunya_pazar",
+          "nodeLineageTag": "1b229a96-4f49-5cc6-8e68-4cd541fa55d9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 943.67813909488052,
+            "y": 115.88882198246665
+          },
+          "nodeIndex": "filo",
+          "nodeLineageTag": "fb268069-ab9c-5287-b16f-682389c38c15",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 149.07795319586182,
+            "y": -50
+          },
+          "nodeIndex": "tedarikci",
+          "nodeLineageTag": "fb43e960-330b-512f-9525-5a3d7b97c654",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 530.018906663593
+          },
+          "nodeIndex": "tr_ihracat",
+          "nodeLineageTag": "e2d6c00e-5522-5b91-9152-d80ca3fd4e29",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 338.9787493606035,
+            "y": 254.43178985235141
+          },
+          "nodeIndex": "ulke",
+          "nodeLineageTag": "1eb6e45a-ab90-5043-9fa2-b0796c133275",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1461.6781390948806,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Agir",
+          "nodeLineageTag": "f656b37b-feed-5956-94c9-e653d4e14c75",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1745.6781390948806,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Boyut",
+          "nodeLineageTag": "bca2026a-9623-5698-a173-d6282e6b1955",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2029.6781390948806,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Buyume",
+          "nodeLineageTag": "87371b40-2e54-5739-984f-4babc6d94069",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2313.6781390948809,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Hacim",
+          "nodeLineageTag": "8b33ef66-4cfb-5c1a-acd9-cb09a4529a91",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2597.6781390948809,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Ivme",
+          "nodeLineageTag": "89629c52-b7b1-5ddb-872c-bed5aa72e339",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2881.6781390948809,
+            "y": 414.70327182750066
+          },
+          "nodeIndex": "W_Yas",
+          "nodeLineageTag": "08fee77a-c3f5-5d30-bd54-6d93bfd211c9",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

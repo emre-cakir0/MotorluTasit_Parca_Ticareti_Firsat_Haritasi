@@ -1,0 +1,40 @@
+{
+  "name": "AgirTicariKoyu",
+  "dataColors": [
+    "#8A91C4",
+    "#6B8FBF",
+    "#6AA597",
+    "#BF8077",
+    "#DDD6C4",
+    "#3A5A87",
+    "#8FA3C0",
+    "#A89C80"
+  ],
+  "background": "#131D33",
+  "foreground": "#E8EDF5",
+  "tableAccent": "#8A91C4",
+  "maximum": "#8A91C4",
+  "center": "#6B8FBF",
+  "minimum": "#3A5A87",
+  "bad": "#BF8077",
+  "good": "#6AA597",
+  "neutral": "#8FA3C0",
+  "textClasses": {
+    "label": {
+      "color": "#A3B1C9",
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "color": "#E8EDF5",
+      "fontFace": "Segoe UI Semibold"
+    },
+    "title": {
+      "color": "#E8EDF5",
+      "fontFace": "Segoe UI Semibold"
+    },
+    "header": {
+      "color": "#E8EDF5",
+      "fontFace": "Segoe UI Semibold"
+    }
+  }
+}

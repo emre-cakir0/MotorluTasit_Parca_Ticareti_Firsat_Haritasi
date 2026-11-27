@@ -1,0 +1,26 @@
+model Model
+	culture: tr-TR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: tr-TR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["ulke","dunya_pazar","tedarikci","avrupa","filo","tr_ihracat","W_Hacim","W_Yas","W_Buyume","W_Boyut","W_Ivme","W_Agir","_Olcu"]
+
+ref table ulke
+ref table dunya_pazar
+ref table tedarikci
+ref table avrupa
+ref table filo
+ref table tr_ihracat
+ref table W_Hacim
+ref table W_Yas
+ref table W_Buyume
+ref table W_Boyut
+ref table W_Ivme
+ref table W_Agir
+ref table _Olcu
+

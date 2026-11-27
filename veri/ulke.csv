@@ -1,0 +1,216 @@
+iso3,ulke_tr,ulke_en,kita,bolge_dunya,avrupa_katmani,iso2,m49
+ALB,Arnavutluk,Albania,A,Avrupa,True,AL,8
+DZA,Cezayir,Algeria,F,Orta Doğu ve Kuzey Afrika,False,DZ,12
+AND,Andorra,Andorra,A,Avrupa,False,AD,20
+AGO,Angola,Angola,F,Sahra Altı Afrika,False,AO,24
+ATG,Antigua ve Barbuda,Antigua and Barbuda,N,Orta Amerika ve Karayipler,False,AG,28
+AZE,Azerbaycan,Azerbaijan,S,Orta Asya ve Kafkasya,False,AZ,31
+ARG,Arjantin,Argentina,G,Güney Amerika,False,AR,32
+AUS,Avustralya,Australia,O,Okyanusya,False,AU,36
+AUT,Avusturya,Austria,A,Avrupa,True,AT,40
+BHS,Bahamalar,Bahamas,N,Orta Amerika ve Karayipler,False,BS,44
+BHR,Bahreyn,Bahrain,S,Orta Doğu ve Kuzey Afrika,False,BH,48
+BGD,Bangladeş,Bangladesh,S,Güney Asya,False,BD,50
+ARM,Ermenistan,Armenia,S,Orta Asya ve Kafkasya,False,AM,51
+BRB,Barbados,Barbados,N,Orta Amerika ve Karayipler,False,BB,52
+BEL,Belçika,Belgium,A,Avrupa,True,BE,56
+BMU,Bermuda,Bermuda,N,Orta Amerika ve Karayipler,False,BM,60
+BTN,Butan,Bhutan,S,Güney Asya,False,BT,64
+BOL,Bolivya,Bolivia,G,Güney Amerika,False,BO,68
+BIH,Bosna-Hersek,Bosnia and Herzegovina,A,Avrupa,True,BA,70
+BWA,Botsvana,Botswana,F,Sahra Altı Afrika,False,BW,72
+BRA,Brezilya,Brazil,G,Güney Amerika,False,BR,76
+BLZ,Belize,Belize,N,Orta Amerika ve Karayipler,False,BZ,84
+BRN,Bruney,Brunei,S,Doğu ve Güneydoğu Asya,False,BN,96
+BGR,Bulgaristan,Bulgaria,A,Avrupa,True,BG,100
+MMR,Myanmar,Myanmar,S,Doğu ve Güneydoğu Asya,False,MM,104
+BDI,Burundi,Burundi,F,Sahra Altı Afrika,False,BI,108
+BLR,Belarus,Belarus,A,Avrupa,False,BY,112
+KHM,Kamboçya,Cambodia,S,Doğu ve Güneydoğu Asya,False,KH,116
+CMR,Kamerun,Cameroon,F,Sahra Altı Afrika,False,CM,120
+CAN,Kanada,Canada,N,Kuzey Amerika,False,CA,124
+CPV,Cabo Verde,Cabo Verde,F,Sahra Altı Afrika,False,CV,132
+CYM,Cayman Adaları,Cayman Islands,N,Orta Amerika ve Karayipler,False,KY,136
+CAF,Orta Afrika Cumhuriyeti,Central African Republic,F,Sahra Altı Afrika,False,CF,140
+LKA,Sri Lanka,Sri Lanka,S,Güney Asya,False,LK,144
+TCD,Çad,Chad,F,Sahra Altı Afrika,False,TD,148
+CHL,Şili,Chile,G,Güney Amerika,False,CL,152
+CHN,Çin,China,S,Doğu ve Güneydoğu Asya,False,CN,156
+COL,Kolombiya,Colombia,G,Güney Amerika,False,CO,170
+COM,Komorlar Birliği,Comoros,F,Sahra Altı Afrika,False,KM,174
+COG,Kongo,Congo,F,Sahra Altı Afrika,False,CG,178
+COD,Kongo Demokratik Cumhuriyeti,DR Congo,F,Sahra Altı Afrika,False,CD,180
+CRI,Kostarika,Costa Rica,N,Orta Amerika ve Karayipler,False,CR,188
+HRV,Hırvatistan,Croatia,A,Avrupa,True,HR,191
+CUB,Küba,Cuba,N,Orta Amerika ve Karayipler,False,CU,192
+CYP,Kıbrıs (Rum Kesimi),Cyprus,A,Avrupa,True,CY,196
+CZE,Çekya,Czechia,A,Avrupa,True,CZ,203
+BEN,Benin,Benin,F,Sahra Altı Afrika,False,BJ,204
+DNK,Danimarka,Denmark,A,Avrupa,True,DK,208
+DMA,Dominik,Dominica,N,Orta Amerika ve Karayipler,False,DM,212
+DOM,Dominik Cumhuriyeti,Dominican Republic,N,Orta Amerika ve Karayipler,False,DO,214
+ECU,Ekvator,Ecuador,G,Güney Amerika,False,EC,218
+SLV,El Salvador,El Salvador,N,Orta Amerika ve Karayipler,False,SV,222
+GNQ,Ekvator Ginesi,Equatorial Guinea,F,Sahra Altı Afrika,False,GQ,226
+ETH,Etiyopya,Ethiopia,F,Sahra Altı Afrika,False,ET,231
+ERI,Eritre,Eritrea,F,Sahra Altı Afrika,False,ER,232
+EST,Estonya,Estonia,A,Avrupa,True,EE,233
+FJI,Fiji,Fiji,O,Okyanusya,False,FJ,242
+FIN,Finlandiya,Finland,A,Avrupa,True,FI,246
+FRA,Fransa,France,A,Avrupa,True,FR,251
+PYF,Fransız Polinezyası,French Polynesia,O,Okyanusya,False,PF,258
+DJI,Cibuti,Djibouti,F,Sahra Altı Afrika,False,DJ,262
+GAB,Gabon,Gabon,F,Sahra Altı Afrika,False,GA,266
+GEO,Gürcistan,Georgia,S,Orta Asya ve Kafkasya,True,GE,268
+GMB,Gambiya,Gambia,F,Sahra Altı Afrika,False,GM,270
+PSE,Filistin Devleti,Palestine,S,Orta Doğu ve Kuzey Afrika,False,PS,275
+DEU,Almanya,Germany,A,Avrupa,True,DE,276
+GHA,Gana,Ghana,F,Sahra Altı Afrika,False,GH,288
+KIR,Kiribati,Kiribati,O,Okyanusya,False,KI,296
+GRC,Yunanistan,Greece,A,Avrupa,True,GR,300
+GRL,Grönland,Greenland,N,Orta Amerika ve Karayipler,False,GL,304
+GRD,Grenada,Grenada,N,Orta Amerika ve Karayipler,False,GD,308
+GTM,Guatemala,Guatemala,N,Orta Amerika ve Karayipler,False,GT,320
+GIN,Gine,Guinea,F,Sahra Altı Afrika,False,GN,324
+GUY,Guyana,Guyana,G,Güney Amerika,False,GY,328
+HTI,Haiti,Haiti,N,Orta Amerika ve Karayipler,False,HT,332
+HND,Honduras,Honduras,N,Orta Amerika ve Karayipler,False,HN,340
+HKG,Hong Kong,Hong Kong,S,Doğu ve Güneydoğu Asya,False,HK,344
+HUN,Macaristan,Hungary,A,Avrupa,True,HU,348
+ISL,İzlanda,Iceland,A,Avrupa,True,IS,352
+IDN,Endonezya,Indonesia,S,Doğu ve Güneydoğu Asya,False,ID,360
+IRN,İran,Iran,S,Orta Doğu ve Kuzey Afrika,False,IR,364
+IRQ,Irak,Iraq,S,Orta Doğu ve Kuzey Afrika,False,IQ,368
+IRL,İrlanda,Ireland,A,Avrupa,True,IE,372
+ISR,İsrail,Israel,S,Orta Doğu ve Kuzey Afrika,False,IL,376
+ITA,İtalya,Italy,A,Avrupa,True,IT,380
+CIV,Kotdivuar,Côte d'Ivoire,F,Sahra Altı Afrika,False,CI,384
+JAM,Jamaika,Jamaica,N,Orta Amerika ve Karayipler,False,JM,388
+JPN,Japonya,Japan,S,Doğu ve Güneydoğu Asya,False,JP,392
+KAZ,Kazakistan,Kazakhstan,S,Orta Asya ve Kafkasya,False,KZ,398
+JOR,Ürdün,Jordan,S,Orta Doğu ve Kuzey Afrika,False,JO,400
+KEN,Kenya,Kenya,F,Sahra Altı Afrika,False,KE,404
+KOR,Güney Kore,South Korea,S,Doğu ve Güneydoğu Asya,False,KR,410
+XKX,Kosova,Kosovo,A,Avrupa,True,XK,412
+KWT,Kuveyt,Kuwait,S,Orta Doğu ve Kuzey Afrika,False,KW,414
+KGZ,Kırgızistan,Kyrgyzstan,S,Orta Asya ve Kafkasya,False,KG,417
+LAO,Laos,Laos,S,Doğu ve Güneydoğu Asya,False,LA,418
+LBN,Lübnan,Lebanon,S,Orta Doğu ve Kuzey Afrika,False,LB,422
+LSO,Lesotho,Lesotho,F,Sahra Altı Afrika,False,LS,426
+LVA,Letonya,Latvia,A,Avrupa,True,LV,428
+LBR,Liberya,Liberia,F,Sahra Altı Afrika,False,LR,430
+LBY,Libya,Libya,F,Orta Doğu ve Kuzey Afrika,False,LY,434
+LIE,Liechtenstein,Liechtenstein,A,Avrupa,True,LI,438
+LTU,Litvanya,Lithuania,A,Avrupa,True,LT,440
+LUX,Lüksemburg,Luxembourg,A,Avrupa,True,LU,442
+MAC,Makao,Macao,S,Doğu ve Güneydoğu Asya,False,MO,446
+MDG,Madagaskar,Madagascar,F,Sahra Altı Afrika,False,MG,450
+MWI,Malavi,Malawi,F,Sahra Altı Afrika,False,MW,454
+MYS,Malezya,Malaysia,S,Doğu ve Güneydoğu Asya,False,MY,458
+MDV,Maldivler,Maldives,S,Güney Asya,False,MV,462
+MLI,Mali,Mali,F,Sahra Altı Afrika,False,ML,466
+MLT,Malta,Malta,A,Avrupa,True,MT,470
+MRT,Moritanya,Mauritania,F,Sahra Altı Afrika,False,MR,478
+MUS,Mauritius,Mauritius,F,Sahra Altı Afrika,False,MU,480
+MEX,Meksika,Mexico,N,Kuzey Amerika,False,MX,484
+TWN,Tayvan,Taiwan,S,Doğu ve Güneydoğu Asya,False,TW,490
+MNG,Moğolistan,Mongolia,S,Doğu ve Güneydoğu Asya,False,MN,496
+MDA,Moldova,Moldova,A,Avrupa,True,MD,498
+MNE,Karadağ,Montenegro,A,Avrupa,True,ME,499
+MSR,Montserrat,Montserrat,N,Orta Amerika ve Karayipler,False,MS,500
+MAR,Fas,Morocco,F,Orta Doğu ve Kuzey Afrika,False,MA,504
+MOZ,Mozambik,Mozambique,F,Sahra Altı Afrika,False,MZ,508
+OMN,Umman,Oman,S,Orta Doğu ve Kuzey Afrika,False,OM,512
+NAM,Namibya,Namibia,F,Sahra Altı Afrika,False,NA,516
+NPL,Nepal,Nepal,S,Güney Asya,False,NP,524
+NLD,Hollanda,Netherlands,A,Avrupa,True,NL,528
+CUW,Curaçao,Curaçao,N,Orta Amerika ve Karayipler,False,CW,531
+ABW,Aruba,Aruba,N,Orta Amerika ve Karayipler,False,AW,533
+NZL,Yeni Zelanda,New Zealand,O,Okyanusya,False,NZ,554
+NIC,Nikaragua,Nicaragua,N,Orta Amerika ve Karayipler,False,NI,558
+NER,Nijer,Niger,F,Sahra Altı Afrika,False,NE,562
+NGA,Nijerya,Nigeria,F,Sahra Altı Afrika,False,NG,566
+NOR,Norveç,Norway,A,Avrupa,True,NO,579
+PAK,Pakistan,Pakistan,S,Güney Asya,False,PK,586
+PAN,Panama,Panama,N,Orta Amerika ve Karayipler,False,PA,591
+PNG,Papua Yeni Gine,Papua New Guinea,O,Okyanusya,False,PG,598
+PRY,Paraguay,Paraguay,G,Güney Amerika,False,PY,600
+PER,Peru,Peru,G,Güney Amerika,False,PE,604
+PHL,Filipinler,Philippines,S,Doğu ve Güneydoğu Asya,False,PH,608
+POL,Polonya,Poland,A,Avrupa,True,PL,616
+PRT,Portekiz,Portugal,A,Avrupa,True,PT,620
+TLS,Doğu Timor,Timor-Leste,S,Doğu ve Güneydoğu Asya,False,TL,626
+QAT,Katar,Qatar,S,Orta Doğu ve Kuzey Afrika,False,QA,634
+ROU,Romanya,Romania,A,Avrupa,True,RO,642
+RUS,Rusya Federasyonu,Russia,A,Avrupa,False,RU,643
+RWA,Ruanda,Rwanda,F,Sahra Altı Afrika,False,RW,646
+LCA,St. Lucia,Saint Lucia,N,Orta Amerika ve Karayipler,False,LC,662
+VCT,St. Vincent ve Grenadines,Saint Vincent and the Grenadines,N,Orta Amerika ve Karayipler,False,VC,670
+STP,Sao Tome ve Prinsipe,Sao Tome and Principe,F,Sahra Altı Afrika,False,ST,678
+SAU,Suudi Arabistan,Saudi Arabia,S,Orta Doğu ve Kuzey Afrika,False,SA,682
+SEN,Senegal,Senegal,F,Sahra Altı Afrika,False,SN,686
+SRB,Sırbistan,Serbia,A,Avrupa,True,RS,688
+SYC,Seyşeller,Seychelles,F,Sahra Altı Afrika,False,SC,690
+SLE,Sierra Leone,Sierra Leone,F,Sahra Altı Afrika,False,SL,694
+SGP,Singapur,Singapore,S,Doğu ve Güneydoğu Asya,False,SG,702
+SVK,Slovakya,Slovakia,A,Avrupa,True,SK,703
+VNM,Vietnam,Vietnam,S,Doğu ve Güneydoğu Asya,False,VN,704
+SVN,Slovenya,Slovenia,A,Avrupa,True,SI,705
+SOM,Somali,Somalia,F,Sahra Altı Afrika,False,SO,706
+ZAF,Güney Afrika Cumhuriyeti,South Africa,F,Sahra Altı Afrika,False,ZA,710
+ZWE,Zimbabve,Zimbabwe,F,Sahra Altı Afrika,False,ZW,716
+ESP,İspanya,Spain,A,Avrupa,True,ES,724
+SSD,Güney Sudan,South Sudan,F,Sahra Altı Afrika,False,SS,728
+SDN,Sudan,Sudan,F,Sahra Altı Afrika,False,SD,729
+SUR,Surinam,Suriname,G,Güney Amerika,False,SR,740
+SWZ,Esvatini,Eswatini,F,Sahra Altı Afrika,False,SZ,748
+SWE,İsveç,Sweden,A,Avrupa,True,SE,752
+CHE,İsviçre,Switzerland,A,Avrupa,True,CH,757
+SYR,Suriye,Syria,S,Orta Doğu ve Kuzey Afrika,False,SY,760
+TJK,Tacikistan,Tajikistan,S,Orta Asya ve Kafkasya,False,TJ,762
+THA,Tayland,Thailand,S,Doğu ve Güneydoğu Asya,False,TH,764
+TGO,Togo,Togo,F,Sahra Altı Afrika,False,TG,768
+TON,Tonga,Tonga,O,Okyanusya,False,TO,776
+TTO,Trinidad ve Tobago,Trinidad and Tobago,N,Orta Amerika ve Karayipler,False,TT,780
+ARE,BAE,United Arab Emirates,S,Orta Doğu ve Kuzey Afrika,False,AE,784
+TUN,Tunus,Tunisia,F,Orta Doğu ve Kuzey Afrika,False,TN,788
+TUR,Türkiye,Türkiye,T,Türkiye,True,TR,792
+TKM,Türkmenistan,Turkmenistan,S,Orta Asya ve Kafkasya,False,TM,795
+TCA,Türk ve Caicos Ad.,Turks and Caicos Islands,N,Orta Amerika ve Karayipler,False,TC,796
+UGA,Uganda,Uganda,F,Sahra Altı Afrika,False,UG,800
+UKR,Ukrayna,Ukraine,A,Avrupa,False,UA,804
+MKD,Kuzey Makedonya,North Macedonia,A,Avrupa,True,MK,807
+EGY,Mısır,Egypt,F,Orta Doğu ve Kuzey Afrika,False,EG,818
+GBR,Birleşik Krallık,United Kingdom,A,Avrupa,True,GB,826
+TZA,Tanzanya,Tanzania,F,Sahra Altı Afrika,False,TZ,834
+USA,ABD,United States,N,Kuzey Amerika,False,US,842
+BFA,Burkina Faso,Burkina Faso,F,Sahra Altı Afrika,False,BF,854
+URY,Uruguay,Uruguay,G,Güney Amerika,False,UY,858
+UZB,Özbekistan,Uzbekistan,S,Orta Asya ve Kafkasya,False,UZ,860
+VEN,Venezuela,Venezuela,G,Güney Amerika,False,VE,862
+WSM,Samoa,Samoa,O,Okyanusya,False,WS,882
+YEM,Yemen,Yemen,S,Orta Doğu ve Kuzey Afrika,False,YE,887
+ZMB,Zambia,Zambia,F,Sahra Altı Afrika,False,ZM,894
+AFG,Afganistan,Afghanistan,S,Güney Asya,False,AF,4
+IND,Hindistan,India,S,Güney Asya,False,IN,699
+XXA,Anguilla,Anguilla,N,Orta Amerika ve Karayipler,False,AI,660
+GNB,Gine Bissau,Guinea-Bissau,F,Sahra Altı Afrika,False,GW,
+KNA,St. Kitts ve Nevis,Saint Kitts and Nevis,N,Orta Amerika ve Karayipler,False,KN,
+XKT,Kuzey Kıbrıs Türk Cum.,Northern Cyprus,A,Avrupa,False,,
+FRO,Faroe Adaları,Faroe Islands,A,Avrupa,False,FO,234
+GIB,Cebelitarık,Gibraltar,A,Avrupa,False,GI,
+SMR,San Marino,San Marino,A,Avrupa,False,SM,
+VIR,ABD Virjin Adaları,US Virgin Islands,N,Orta Amerika ve Karayipler,False,VI,
+VGB,Britanya Virjin Ad.,British Virgin Islands,N,Orta Amerika ve Karayipler,False,VG,
+ATA,Antarktika,Antarctica,D,Diğer,False,AQ,
+IOT,Britanya Hint Okyanusu Toprakları,British Indian Ocean Territory,D,Diğer,False,IO,
+MYT,Mayotte,Mayotte,F,Sahra Altı Afrika,False,YT,
+SHN,St. Helena,Saint Helena,F,Sahra Altı Afrika,False,SH,
+MHL,Marşal Adaları,Marshall Islands,O,Okyanusya,False,MH,
+PLW,Palau,Palau,O,Okyanusya,False,PW,
+MNP,Kuzey Mariana Adaları,Northern Mariana Islands,O,Okyanusya,False,MP,
+ASM,Amerikan Samoası,American Samoa,O,Okyanusya,False,AS,
+GUM,Guam,Guam,O,Okyanusya,False,GU,
+UMI,ABD Küçük Out.Adl.,US Minor Outlying Islands,D,Diğer,False,UM,
+NCL,Yeni Kaledonya,New Caledonia,O,Okyanusya,False,NC,
+CCK,Cocos Adaları,Cocos Islands,O,Okyanusya,False,CC,

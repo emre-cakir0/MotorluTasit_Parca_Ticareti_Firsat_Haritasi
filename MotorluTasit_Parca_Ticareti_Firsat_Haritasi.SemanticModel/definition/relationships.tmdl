@@ -1,0 +1,20 @@
+relationship 7578ab77-b9a6-507e-8491-f4e4e344a8fa
+	fromColumn: dunya_pazar.iso3
+	toColumn: ulke.iso3
+
+relationship cac9d579-4b34-5e2b-b0d0-8c354302c87e
+	fromColumn: tedarikci.iso3
+	toColumn: ulke.iso3
+
+relationship 2daafac6-0368-539d-877f-a68533b0693b
+	fromColumn: avrupa.iso3
+	toColumn: ulke.iso3
+
+relationship 7d92daef-f419-598e-8c29-afd766ae3cdb
+	fromColumn: tr_ihracat.iso3
+	toColumn: ulke.iso3
+
+relationship 49a7db85-41cf-58ad-8134-c2d7d33aee13
+	fromColumn: filo.iso3
+	toColumn: avrupa.iso3
+

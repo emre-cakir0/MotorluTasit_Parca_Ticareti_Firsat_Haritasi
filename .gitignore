@@ -1,0 +1,9 @@
+# Power BI yerel dosyaları
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix
+*.tmp
+~$*
+# Geçici paketler
+*.zip
+ekran_tmp/
