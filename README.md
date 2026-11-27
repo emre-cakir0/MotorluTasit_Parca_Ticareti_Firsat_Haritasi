@@ -59,7 +59,7 @@ Yani liste ağırlıklara duyarlıdır: ağırlıklar çok oynarsa sıralama bel
 
 | | |
 |---|---|
-| ![Harita: Türkiye ipucu](docs/ekran/02-harita-turkiye-ipucu.png) | ![Ülke profili: Türkiye](docs/ekran/03-ulke-profili-china.png) |
+| ![Harita: Fransa ipucu](docs/ekran/02-harita-fransa-ipucu.png) | ![Ülke profili: Türkiye](docs/ekran/03-ulke-profili-china.png) |
 | ![Ülke profili](docs/ekran/04-ulke-profili.png) | ![Araç sayısı ve yaşı](docs/ekran/05-arac-sayisi-yasi.png) |
 | ![Fırsat skoru](docs/ekran/06-firsat-skoru.png) | ![Türkiye'nin konumu](docs/ekran/07-turkiyenin-konumu.png) |
 | ![Sektör analizi](docs/ekran/08-sektor-analizi.png) | ![Yöntem ve sınırlar](docs/ekran/09-yontem-ve-sinirlar.png) |
